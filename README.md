@@ -40,16 +40,6 @@ Remoter sits at that layer.
 - DevTools, SaaS, AI companies
 - Teams needing communication, storytelling, community, growth
 
-## Pricing
-### Candidates
-- 3 free applications
-- Then $10-20 pack
-- Priority review, profile feedback, proof badge, direct intro chance
-
-### Companies
-- Pay for shortlist
-- Pay for featured job
-- Pay on hire
 
 ## Open-source layer
 - Free proof profile
@@ -57,14 +47,6 @@ Remoter sits at that layer.
 - Community recipes and guides
 - Open core, paid hosted convenience
 
-## MVP in this repo
-- Landing page
-- Proof profile mock
-- Jobs list mock
-- Pricing section
-- Waitlist form, local only
-
-Open `index.html` in browser. No build step.
 
 ## Docs
 - [PRD](docs/PRD.md)

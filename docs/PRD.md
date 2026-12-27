@@ -17,7 +17,7 @@ Secondary later: non-tech remote roles.
 2. Proof profile: open source, projects, content, talks, videos, writing, community
 3. Soft-skill proof tags: communication, storytelling, leadership, consistency
 4. Curated remote jobs list
-5. Apply flow, 3 free then $10-20 pack
+5. Apply flow
 6. Company shortlist request
 
 ## Non-goals v1
@@ -27,9 +27,6 @@ Secondary later: non-tech remote roles.
 - No mass job scraping
 - No generic job board
 
-## Pricing
-Candidates: 3 free, $10-20 pack after.
-Companies: shortlist, featured job, hire fee.
 
 ## Success metrics
 - Waitlist signups

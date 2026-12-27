@@ -6,13 +6,10 @@
 - 20 curated remote jobs
 - 10 company pitches
 - Manual matching spreadsheet
-- Price test $10-20 pack
 
-## Phase 2 MVP
-- Auth and proof profile editor
-- Jobs and apply flow
-- Payment pack
-- Company shortlist dashboard
+## Phase 2 Build
+- Profile showcase
+- Job listing and apply flow
 - Open-source proof import
 
 ## Phase 3 Scale
