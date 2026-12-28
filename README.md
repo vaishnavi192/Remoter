@@ -49,12 +49,20 @@ Remoter sits at that layer.
 
 
 ## Website
-Starting website code is in this repo:
-- `index.html` — landing page, roles, proof profile, how it works, companies and waitlist sections
-- `styles.css` — violet, black and white design system
-- `app.js` — sample role filtering, proof profile draft saving and waitlist form handling
+Built with Next.js App Router and TypeScript. Violet, black and white design.
 
-Open `index.html` in a browser to run it. No build step needed.
+Run locally:
+```bash
+npm install
+npm run dev
+```
+
+Build static export:
+```bash
+npm run build
+```
+
+GitHub Pages deployment is configured in `.github/workflows/deploy.yml` and publishes the static export from `out/`.
 
 ## Docs
 - [PRD](docs/PRD.md)
