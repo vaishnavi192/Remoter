@@ -48,6 +48,14 @@ Remoter sits at that layer.
 - Open core, paid hosted convenience
 
 
+## Website
+Starting website code is in this repo:
+- `index.html` — landing page, roles, proof profile, how it works, companies and waitlist sections
+- `styles.css` — red, black and white design system
+- `app.js` — sample role filtering, proof profile draft saving and waitlist form handling
+
+Open `index.html` in a browser to run it. No build step needed.
+
 ## Docs
 - [PRD](docs/PRD.md)
 - [Roadmap](docs/ROADMAP.md)
